@@ -1,0 +1,25 @@
+{
+  "31337": {
+    "dapp": {
+      "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+    },
+    "usd": {
+      "address": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512"
+    },
+    "amm": {
+      "address": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+    }
+  },
+  "11155111": {
+    "dapp": {
+      "address": "0x74b7Fc2ccBc6Dab83951dA5F07E0FD7889f520f9"
+    },
+    "usd": {
+      "address": "0x73C20202A853a6A6599667Ba8956D7a7af9bD3c3"
+    },
+    "amm": {
+      "address": "0x02eEEA58E0B44F3b021eFebC6Fc121eAcC4e4f9F",
+      "deployBlock": 10788053
+    }
+  }
+}
