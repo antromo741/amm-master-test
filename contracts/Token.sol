@@ -16,7 +16,6 @@ contract Token {
         address indexed from,
         address indexed to,
         uint256 value,
-        uint256 newValue
     );
 
     event Approval(
